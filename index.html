@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7effb"><title>Lumé Bites | Open Pre-Order</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--purple:#87639a;--deep:#5e426e;--muted:#8b7d90;--line:#eadfed;--pale:#f8effa}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#f8effa,#fffafd 48%,#fff);color:#45364c;font-family:"DM Sans",sans-serif}
+.wrap{width:min(960px,92%);margin:auto;padding:24px 0 50px}header{text-align:center;padding:20px 10px 28px}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--purple);font-weight:700}
+h1{font:700 clamp(43px,9vw,68px)/1.05 "Playfair Display",serif;color:var(--deep);margin:12px 0 8px}
+.tagline{font-size:12px;letter-spacing:1.5px;color:var(--muted)}
+.hero{background:#ffffffdf;border:1px solid var(--line);border-radius:25px;padding:25px 18px;text-align:center;box-shadow:0 12px 35px #5f416e10}
+.pill{display:inline-block;background:#efe1f3;color:var(--deep);padding:8px 15px;border-radius:99px;font-size:11px;font-weight:700;letter-spacing:1.5px}
+.hero h2{font:600 29px "Playfair Display",serif;color:var(--deep);margin:15px 0 8px}
+.hero p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
+.date,.delivery{display:table;margin:14px auto 0;padding:10px 14px;border-radius:12px;font-size:12px;font-weight:700}
+.date{background:#fbf5fc;border:1px dashed #d9c5e1;color:var(--deep)}
+.delivery{background:#f0e8f4;color:#684c77}
+.section-title{font:600 27px "Playfair Display",serif;color:var(--deep);margin:32px 0 15px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.product{background:white;border:1px solid var(--line);border-radius:19px;overflow:hidden;box-shadow:0 8px 24px #5f416e0c}
+.photo{height:205px;background:#f0e6f3;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.product-body{padding:15px}.product h3{font-size:15px;color:var(--deep);margin:0 0 6px;line-height:1.35}
+.desc{font-size:12px;color:var(--muted);min-height:32px;line-height:1.5}
+.price{font-size:19px;font-weight:700;color:var(--purple);margin:12px 0}
+.price small{font-size:11px;color:#9a8b9e;font-weight:500}
+.qty{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:11px;padding:6px 8px}
+.qty button{border:0;background:#f2e8f5;color:var(--deep);width:30px;height:30px;border-radius:9px;font-size:19px;cursor:pointer}
+.qty span{font-weight:700}
+label{display:block;font-size:12px;font-weight:700;color:var(--deep);margin:13px 0 7px}
+input,textarea,select{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px;font:14px "DM Sans",sans-serif;color:#45364c;background:#fffdfd}
+.order{margin-top:27px;background:white;border:1px solid var(--line);border-radius:21px;padding:22px;box-shadow:0 10px 30px #5f416e0d}
+.order h2{font:600 25px "Playfair Display",serif;color:var(--deep);margin:0 0 14px}
+.summary{background:#faf5fb;border-radius:13px;padding:14px;margin-top:18px}
+.sumrow{display:flex;justify-content:space-between;gap:12px;font-size:13px;margin:8px 0;color:var(--muted)}
+.sumrow.total{border-top:1px solid var(--line);padding-top:12px;margin-top:12px;color:var(--deep);font-weight:700;font-size:17px}
+.small{font-size:11px;line-height:1.6;color:var(--muted);margin-top:10px}
+.cta{width:100%;border:0;border-radius:13px;padding:15px;background:var(--purple);color:white;font:700 14px "DM Sans",sans-serif;letter-spacing:.3px;margin-top:15px;cursor:pointer}
+.note{text-align:center;color:var(--muted);font-size:11px;line-height:1.7;margin:14px 4px 0}
+footer{text-align:center;color:#a99cac;font-size:11px;margin-top:27px;letter-spacing:.6px}
+@media(max-width:700px){.products{grid-template-columns:1fr;gap:12px}.product{display:grid;grid-template-columns:118px 1fr}.photo{height:100%;min-height:174px}.product-body{padding:13px}.desc{min-height:0}.hero{padding:22px 15px}}
+</style></head>
+<body><main class="wrap">
+<header><div class="eyebrow">Homemade treats · Made with love</div><h1>Lumé Bites</h1><div class="tagline">LITTLE BITES, LOVELY DELIGHTS ♡</div></header>
+<section class="hero"><span class="pill">OPEN PRE-ORDER</span><h2>A little sweetness for your day</h2>
+<p>Camilan homemade yang siap nemenin harimu.<br>Pilih camilan favoritmu dan pesan di bawah, ya!</p>
+<div class="date">♡ PO DAY · Jumat, 25 Desember 2026</div>
+<div class="delivery">FREE DELIVERY · Minimal pembelian Rp20.000</div></section>
+<h2 class="section-title">Our treats</h2>
+<section class="products">
+<article class="product"><div class="photo"><img src="images/lumpia-ubi-cokelat.jpg" alt="Lumpia ubi ungu isi cokelat"></div><div class="product-body">
+<h3>Lumpia Ubi Ungu — Cokelat</h3><div class="desc">Ubi ungu dengan isian cokelat.</div><div class="price">Rp5.000 <small>/ 3 pcs</small></div>
+<div class="qty"><button type="button" onclick="changeQty(0,-1)">−</button><span id="q0">0</span><button type="button" onclick="changeQty(0,1)">+</button></div></div></article>
+<article class="product"><div class="photo"><img src="images/lumpia-ubi-keju.jpg" alt="Lumpia ubi ungu isi keju"></div><div class="product-body">
+<h3>Lumpia Ubi Ungu — Keju</h3><div class="desc">Ubi ungu dengan isian keju.</div><div class="price">Rp5.000 <small>/ 3 pcs</small></div>
+<div class="qty"><button type="button" onclick="changeQty(1,-1)">−</button><span id="q1">0</span><button type="button" onclick="changeQty(1,1)">+</button></div></div></article>
+<article class="product"><div class="photo"><img src="images/cheese-roll.jpg" alt="Cheese roll"></div><div class="product-body">
+<h3>Cheese Roll</h3><div class="desc">Cheese roll dengan pilihan topping glaze.</div><div class="price">Rp5.000 <small>/ 5 pcs</small></div>
+<div class="qty"><button type="button" onclick="changeQty(2,-1)">−</button><span id="q2">0</span><button type="button" onclick="changeQty(2,1)">+</button></div>
+<label for="glaze">Pilihan glaze</label><select id="glaze"><option>Matcha</option><option>Tiramisu</option><option>Cokelat</option></select></div></article>
+</section>
+<section class="order"><h2>Place your order ♡</h2>
+<label for="customer">Nama pemesan</label><input id="customer" placeholder="Tulis nama kamu">
+<label for="phone">Nomor WhatsApp pemesan</label><input id="phone" inputmode="tel" placeholder="08xxxxxxxxxx">
+<label for="payment">Metode pembayaran</label><select id="payment"><option>Cash</option><option>QRIS</option></select>
+<label for="notes">Catatan (opsional)</label><textarea id="notes" rows="2" placeholder="Catatan tambahan untuk pesananmu..."></textarea>
+<div class="summary"><strong style="font-size:13px;color:#5e426e">Ringkasan pesanan</strong>
+<div id="details"><div class="sumrow"><span>Belum ada produk dipilih</span><span>—</span></div></div>
+<div class="sumrow total"><span>Total</span><span id="total">Rp0</span></div><div class="small" id="deliveryInfo">Gratis antar berlaku untuk total belanja minimal Rp20.000.</div></div>
+<button class="cta" onclick="checkout()">PESAN VIA WHATSAPP ↗</button>
+<p class="note">Pembayaran tersedia melalui Cash atau QRIS.<br>Gratis antar untuk pembelian minimal Rp20.000.</p></section>
+<footer>THANK YOU FOR SUPPORTING LUMÉ BITES ♡</footer></main>
+<script>
+const products=[
+{name:"Lumpia Ubi Ungu — Cokelat",price:5000,unit:"3 pcs"},
+{name:"Lumpia Ubi Ungu — Keju",price:5000,unit:"3 pcs"},
+{name:"Cheese Roll",price:5000,unit:"5 pcs"}];
+const qty=[0,0,0],rupiah=n=>"Rp"+n.toLocaleString("id-ID");
+function changeQty(i,d){qty[i]=Math.max(0,qty[i]+d);document.getElementById("q"+i).textContent=qty[i];render()}
+function render(){
+const chosen=products.map((p,i)=>({...p,count:qty[i]})).filter(p=>p.count>0);
+const total=chosen.reduce((s,p)=>s+p.price*p.count,0);
+document.getElementById("details").innerHTML=chosen.length?chosen.map(p=>`<div class="sumrow"><span>${p.name} (${p.count} × ${p.unit})</span><strong>${rupiah(p.price*p.count)}</strong></div>`).join(""):'<div class="sumrow"><span>Belum ada produk dipilih</span><span>—</span></div>';
+document.getElementById("total").textContent=rupiah(total);
+document.getElementById("deliveryInfo").textContent=total>=20000?"✓ Total belanja memenuhi syarat gratis antar!":"Gratis antar berlaku untuk total belanja minimal Rp20.000.";
+}
+function checkout(){
+const name=document.getElementById("customer").value.trim(),phone=document.getElementById("phone").value.trim(),notes=document.getElementById("notes").value.trim();
+const payment=document.getElementById("payment").value,glaze=document.getElementById("glaze").value;
+const chosen=products.map((p,i)=>({...p,count:qty[i]})).filter(p=>p.count>0);
+if(!name){alert("Isi nama pemesan dulu, ya!");return}if(!phone){alert("Isi nomor WhatsApp pemesan dulu, ya!");return}if(!chosen.length){alert("Pilih minimal satu produk dulu, ya!");return}
+const total=chosen.reduce((s,p)=>s+p.price*p.count,0);
+let lines=["Halo Lumé Bites! Aku mau pesan untuk PO Jumat, 25 Desember 2026.","","Nama: "+name,"No. WhatsApp: "+phone,""];
+chosen.forEach(p=>lines.push(`${p.name} — ${p.count} paket (${p.unit}) = ${rupiah(p.price*p.count)}${p.name==="Cheese Roll"?" | Glaze: "+glaze:""}`));
+lines.push("","Total: "+rupiah(total),"Metode pembayaran: "+payment,"Gratis antar: "+(total>=20000?"Memenuhi syarat":"Belum memenuhi minimum Rp20.000"));
+if(notes)lines.push("Catatan: "+notes);lines.push("","Mohon konfirmasi pesanan saya. Terima kasih!");
+window.open("https://wa.me/6285643460223?text="+encodeURIComponent(lines.join("\n")),"_blank");
+}
+render();
+</script></body></html>
